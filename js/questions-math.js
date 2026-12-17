@@ -106,7 +106,7 @@ window.MATH_QUESTION_BANK = {
   if (!DATA || !BANK) return;
 
   // 0 = 原题+新题全部随机；改成 10 表示每次随机抽 10 题
-  var PICK_COUNT = 0;
+  var PICK_COUNT = 10;
 
   function shuffle(arr) {
     var a = arr.slice();
