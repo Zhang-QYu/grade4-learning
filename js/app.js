@@ -614,6 +614,9 @@
 
     // 练习与测验(课本练习题 + 增补题)
     var practice = u.practice.concat((window.EXTRA_QUESTIONS || {})[uid] || []);
+         if (u._pickLimit > 0) {
+      practice = practice.slice().sort(function () { return Math.random() - 0.5; }).slice(0, u._pickLimit);
+    }
     if (practice && practice.length) {
       html +=
         '<h2 class="section-title">📝 练习与测验</h2>' +
