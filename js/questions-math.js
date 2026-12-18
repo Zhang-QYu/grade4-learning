@@ -133,7 +133,7 @@ window.MATH_QUESTION_BANK = {
       var mixed = shuffle(merged);
 
       unit.practice = mixed;
-unit._pickLimit = PICK_COUNT;
+      unit._pickLimit = PICK_COUNT;
     });
   });
 })();
